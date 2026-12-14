@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "lastFullCheckAt": "2026-12-15T02:49:21+08:00",
+  "sources": [
+    {
+      "id": "env_7",
+      "name": "金鹰资源",
+      "url": "https://jyzyapi.com/provide/vod",
+      "format": "maccms-json",
+      "status": "green",
+      "passed": 5,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:49:00+08:00",
+      "note": "电脑测试 5/5：5样本搜索、详情及ffprobe(video:h264+audio:aac)全部通过，待电视确认",
+      "origins": [
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "env_10",
+      "name": "红牛资源",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "green",
+      "passed": 5,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:46:44+08:00",
+      "note": "电脑测试 5/5：5样本搜索、详情及ffprobe(video:h264+audio:aac)全部通过，待电视确认",
+      "origins": [
+        "ZxxXinI/tvbox",
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_e79d366730f126bb",
+      "name": "豪华资源",
+      "url": "https://www.haohuazy.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "green",
+      "passed": 5,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:48:50+08:00",
+      "note": "电脑测试 5/5：5样本搜索、详情及ffprobe(video:h264+audio:aac)全部通过，待电视确认",
+      "origins": [
+        "jiusanzhou/tvbox"
+      ]
+    },
+    {
+      "id": "auto_520e2f824e4f6e38",
+      "name": "电影天堂",
+      "url": "https://dyttzyw.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "green",
+      "passed": 5,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:46:57+08:00",
+      "note": "电脑测试 5/5：5样本搜索、详情及ffprobe(video:h264+audio:aac)全部通过，待电视确认",
+      "origins": [
+        "YYDS678/uzVideo-extensions"
+      ]
+    },
+    {
+      "id": "env_2",
+      "name": "虎牙资源",
+      "url": "https://www.huyaapi.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "green",
+      "passed": 5,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:49:03+08:00",
+      "note": "电脑测试 5/5：5样本搜索、详情及ffprobe(video:h264+audio:aac)全部通过，待电视确认",
+      "origins": [
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_f2dbc007904f2ccd",
+      "name": "非凡影视",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "green",
+      "passed": 5,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:46:55+08:00",
+      "note": "电脑测试 5/5：5样本搜索、详情及ffprobe(video:h264+audio:aac)全部通过，待电视确认",
+      "origins": [
+        "ZxxXinI/tvbox"
+      ]
+    },
+    {
+      "id": "comm_modu_cc",
+      "name": "魔都资源",
+      "url": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "green",
+      "passed": 5,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:49:21+08:00",
+      "note": "电脑测试 5/5：5样本搜索、详情及ffprobe(video:h264+audio:aac)全部通过，待电视确认",
+      "origins": []
+    },
+    {
+      "id": "env_11",
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "green",
+      "passed": 5,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:49:03+08:00",
+      "note": "电脑测试 5/5：5样本搜索、详情及ffprobe(video:h264+audio:aac)全部通过，待电视确认",
+      "origins": [
+        "ZxxXinI/tvbox",
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "env_0",
+      "name": "360资源",
+      "url": "https://360zyzz.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "green",
+      "passed": 5,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:53:12+08:00",
+      "note": "电脑测试 5/5：5样本搜索、详情及ffprobe(video:h264+audio:aac)全部通过，待电视确认",
+      "origins": [
+        "ZxxXinI/tvbox",
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "env_14",
+      "name": "U酷资源",
+      "url": "https://api.ukuapi88.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "yellow",
+      "passed": 3,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:06+08:00",
+      "note": "电脑测试 3/5：部分通过(video:h264+audio:aac)，失败项：未匹配到正片、m3u8拉取失败(HTTP 502)",
+      "origins": [
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "env_5",
+      "name": "极速资源",
+      "url": "https://jszyapi.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:05+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": [
+        "ZxxXinI/tvbox",
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "env_1",
+      "name": "速播资源",
+      "url": "https://subocaiji.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:48:50+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": [
+        "ZxxXinI/tvbox",
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "env_13",
+      "name": "百度资源",
+      "url": "https://api.apibdzy.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:48:48+08:00",
+      "note": "电脑测试 0/5：未匹配到正片、ffprobe失败(https://vod6.bdzybf11.com/20250125/1cg3V)",
+      "origins": [
+        "ZxxXinI/tvbox",
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "env_4",
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:48:58+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": [
+        "TVboxorg/TVbox",
+        "ZxxXinI/tvbox",
+        "gaotianliuyun/gao",
+        "hd9211/Tvbox1",
+        "jiusanzhou/tvbox"
+      ]
+    },
+    {
+      "id": "auto_10ee9009c31aca81",
+      "name": "爱坤资源",
+      "url": "https://ikunzyapi.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:46:56+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": [
+        "ZxxXinI/tvbox",
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_1332a849cbebd1cd",
+      "name": "闪电资源",
+      "url": "https://sdzyapi.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:01+08:00",
+      "note": "电脑测试 0/5：站方关闭搜索",
+      "origins": [
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_183634466a1600f6",
+      "name": "优质资源",
+      "url": "https://api.yzzy-api.com/inc/api_mac10.php",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:01+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断、网络请求失败",
+      "origins": [
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_361de0f46352c47d",
+      "name": "茅台资源",
+      "url": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:35+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": [
+        "ZxxXinI/tvbox",
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_3b0a8bf2221c04a0",
+      "name": "黑木耳资源",
+      "url": "https://json.heimuer.xyz/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:33+08:00",
+      "note": "电脑测试 0/5：站点返回校验页或网页",
+      "origins": [
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_3c340030770c0794",
+      "name": "索尼资源",
+      "url": "https://suoniapi.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:50+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": [
+        "TVboxorg/TVbox",
+        "gaotianliuyun/gao",
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_3d58f5d95283aeef",
+      "name": "卧龙资源",
+      "url": "https://wolongzyw.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:38+08:00",
+      "note": "电脑测试 0/5：站点返回校验页或网页",
+      "origins": [
+        "ZxxXinI/tvbox"
+      ]
+    },
+    {
+      "id": "auto_4207fc1db8f42922",
+      "name": "豆瓣资源",
+      "url": "https://dbzy.tv/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:35+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断、网络请求失败",
+      "origins": [
+        "ZxxXinI/tvbox"
+      ]
+    },
+    {
+      "id": "auto_47703ae5d6bf0d5c",
+      "name": "无尽资源",
+      "url": "https://api.wujinapi.net/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:38+08:00",
+      "note": "电脑测试 0/5：HTTP 403",
+      "origins": [
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_5c413d55f2ca2d49",
+      "name": "樱花资源",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:58+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": [
+        "ZxxXinI/tvbox",
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_614c4eac89ae5144",
+      "name": "魔爪资源",
+      "url": "https://mozhuazy.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:49+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": [
+        "ZxxXinI/tvbox",
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_696d3e1521a8c83a",
+      "name": "如意资源",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:48:09+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": [
+        "TVboxorg/TVbox",
+        "YYDS678/uzVideo-extensions",
+        "ZxxXinI/tvbox",
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_704747d2b1f63592",
+      "name": "鸭鸭资源",
+      "url": "https://cj.yayazy.net/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:53+08:00",
+      "note": "电脑测试 0/5：站方关闭搜索",
+      "origins": [
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_8a692817647fddab",
+      "name": "旺旺资源",
+      "url": "https://wwzy.tv/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:48:16+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": [
+        "ZxxXinI/tvbox"
+      ]
+    },
+    {
+      "id": "auto_8b8f7d8986067170",
+      "name": "新浪资源",
+      "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:47:56+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断、网络请求失败",
+      "origins": [
+        "ZxxXinI/tvbox"
+      ]
+    },
+    {
+      "id": "auto_990905bd31674f99",
+      "name": "猫眼资源",
+      "url": "https://api.maoyanapi.top/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:48:16+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": [
+        "ZxxXinI/tvbox"
+      ]
+    },
+    {
+      "id": "auto_a9e4bb24a20f8020",
+      "name": "牛牛资源",
+      "url": "https://api.niuniuzy.me/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:48:10+08:00",
+      "note": "电脑测试 0/5：站方关闭搜索",
+      "origins": [
+        "hd9211/Tvbox1"
+      ]
+    },
+    {
+      "id": "auto_b825b48570ac5e7d",
+      "name": "量子资源",
+      "url": "https://lzizy1.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:48:30+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": [
+        "TVboxorg/TVbox"
+      ]
+    },
+    {
+      "id": "comm_tiankong",
+      "name": "天空资源",
+      "url": "https://api.tiankongapi.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:49:10+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": []
+    },
+    {
+      "id": "comm_kuaikan",
+      "name": "快看资源",
+      "url": "https://api.kuaikan-api.com/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:48:51+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断、网络请求失败",
+      "origins": []
+    },
+    {
+      "id": "comm_1080zyku",
+      "name": "1080资源",
+      "url": "https://api.1080zyku.com/inc/apijson.php",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:49:11+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断",
+      "origins": []
+    },
+    {
+      "id": "comm_hwba",
+      "name": "华为吧资源",
+      "url": "https://cj.hwba.live/api.php/provide/vod",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:48:56+08:00",
+      "note": "电脑测试 0/5：DNS污染或TLS阻断、网络请求失败",
+      "origins": []
+    },
+    {
+      "id": "auto_f7061cfe8e1e1f78",
+      "name": "飞速资源",
+      "url": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
+      "format": "maccms-json",
+      "status": "gray",
+      "passed": 0,
+      "total": 5,
+      "checkedAt": "2026-12-15T02:48:31+08:00",
+      "note": "电脑测试 0/5：TLS证书校验失败",
+      "origins": [
+        "TVboxorg/TVbox"
+      ]
+    }
+  ]
+}
